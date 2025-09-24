@@ -1,6 +1,6 @@
 {
     "name": "@elizaos/plugin-ccxt",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "type": "module",
     "main": "dist/index.js",
     "module": "dist/index.js",
@@ -19,11 +19,10 @@
         "dist"
     ],
     "dependencies": {
-        "@elizaos/core": "workspace:*",
+        "@elizaos/core": "1.5.11",
         "tsup": "8.3.5",
-        "ccxt":"4.4.58",
-        "zod": "^3.22.4"
-
+        "ccxt": "4.4.58",
+        "zod": "^4.0.5"
     },
     "scripts": {
         "build": "tsup --format esm --dts",
@@ -35,5 +34,9 @@
     },
     "publishConfig": {
         "access": "public"
+    },
+    "devDependencies": {
+        "@types/node": "^24.5.2",
+        "typescript": "^5.9.2"
     }
 }
